@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UKZN SDASM</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+    }
+    .hero {
+      height: 70vh;
+      background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .overlay {
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 15px;
+    }
+    .container {
+      padding: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media(min-width:768px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media(min-width:768px) {
+      .gallery {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>  <div class="hero">
+    <div class="overlay">
+      <h1>UKZN SDASM</h1>
+      <p>A Place of Worship, Fellowship & Growth</p>
+      <p><i>"For where two or three gather in my name, there am I with them." – Matthew 18:20</i></p>
+    </div>
+  </div>  <div class="container"><div class="grid">
+  <div class="card">
+    <h2>What is SDASM?</h2>
+    <p>
+      SDASM (Seventh-day Adventist Student Movement) is a vibrant spiritual home where students encounter God, build meaningful friendships, and grow into purpose-driven leaders. It is a space filled with joy, praise, and transformation – where faith becomes alive and impactful.
+    </p>
+    <p><i>"I can do all things through Christ who strengthens me." – Philippians 4:13</i></p>
+  </div>
+
+  <div class="card">
+    <h2>Location & Times</h2>
+    <p><b>Venue:</b> SH5 (Shepstone 5)</p>
+    <p><b>Fridays:</b> 16:00 – 18:00</p>
+    <p><b>Sabbath:</b> 09:30 – 17:00</p>
+    <p>Food is provided on Sabbath 🍽️</p>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <h2>Chairperson</h2>
+    <p>
+      A. Makhoba is a visionary leader whose passion for God and people shines brightly. With a heart full of compassion and a spirit of excellence, the Chairperson inspires unity, growth, and spiritual revival.
+    </p>
+    <a class="btn" href="https://wa.me/27828742339">Chat on WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <h2>Secretary</h2>
+    <p>
+      Z. Ndwandwa brings energy, organization, and excellence to SDASM. With a joyful spirit and a keen eye for detail, the Secretary ensures everything flows smoothly.
+    </p>
+    <a class="btn" href="https://wa.me/27767974153">Chat on WhatsApp</a>
+  </div>
+</div>
+
+<h2 style="text-align:center; margin-top:30px;">Gallery</h2>
+<div class="gallery">
+  <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df">
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+  <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94">
+</div>
+
+<div class="footer">
+  <p>"Trust in the Lord with all your heart and lean not on your own understanding." – Proverbs 3:5</p>
+</div>
+
+  </div></body>
+</html>
